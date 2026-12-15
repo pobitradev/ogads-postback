@@ -30,11 +30,12 @@ https://YOUR-DOMAIN.vercel.app/api/postback?key=YOUR_SECRET&offer_id={offer_id}&
 
 ## ৪) Test
 
-Browser-এ এই রকম test URL খোলো (নিজের domain/secret বসিয়ে):
+সবচেয়ে সহজ: live page খোলো → **🧪 Test Notification** অংশে নিজের `POSTBACK_SECRET` বসাও → **Test Notification পাঠাও** button চাপ দাও। Telegram-এ TEST message এলে সব ঠিক আছে।
+
+Browser URL দিয়েও test করা যায় (নিজের domain/secret বসিয়ে):
 
 ```
-https://YOUR-DOMAIN.vercel.app/api/postback?key=YOUR_SECRET&offer_id=123&offer_name=Test+Offer&payout=1.50&source=test&aff_sub=hello
+https://YOUR-DOMAIN.vercel.app/api/test?key=YOUR_SECRET
 ```
 
-সব ঠিক থাকলে Telegram-এ "💰 New OGAds Conversion!" message আসবে আর page-এ `OK` দেখাবে।
 Env var না বসালে কোনটা missing সেটা নামসহ দেখাবে (value কখনো দেখায় না)।
